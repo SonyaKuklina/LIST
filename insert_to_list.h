@@ -5,12 +5,9 @@
 #include "../add_func.h"
 #include <stdbool.h>
 
-typedef struct ListParametrs ListParametrs;
+typedef struct List List;
 
-void InsertAtBegin(ListParametrs* list_par, ErrorType* error, int pos);
-void InsertAtEnd(ListParametrs* list_par, ErrorType* error, int pos);
-bool InsertAtEdges(ListParametrs* list_par, ErrorType* error, int pos);
-void InsertAtCenter(ListParametrs* list_par, ErrorType* error, int pos);
-void UpdateFreeDataAfterInsert(ListParametrs* list_par, ErrorType* error);
+enum ProgramReturn PushFront(int element, struct List* list);
+enum ProgramReturn PushBack(int element, struct List* list);
 
 #endif

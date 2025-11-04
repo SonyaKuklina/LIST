@@ -5,12 +5,9 @@
 #include "../add_func.h"
 #include <stdbool.h>
 
-typedef struct ListParametrs ListParametrs;
+typedef struct List List;
 
-void DeleteFromBegin(ListParametrs* list_par, ErrorType* error, int pos);
-void DeleteFromEnd(ListParametrs* list_par, ErrorType* error, int pos);
-bool DeleteFromEdges(ListParametrs* list_par, ErrorType* error, int pos);
-void DeleteFromCenter(ListParametrs* list_par, ErrorType* error, int pos);
-void UpdateFreeDataAfterDelete(ListParametrs* list_par, ErrorType* error, int pos);
+enum ProgramReturn PopFront(struct List* list);
+enum ProgramReturn PopBack(struct List* list);
 
 #endif
