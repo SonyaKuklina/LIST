@@ -4,7 +4,6 @@
 #include <stddef.h>  // для size_t
 
 typedef uint32_t ErrorType;
-#define SIZE_LIST 15
 
 enum Err_t {
 

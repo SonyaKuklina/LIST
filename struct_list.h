@@ -2,24 +2,24 @@
 #define STRUCT_LIST
 
 #include "add_func.h"
-#define FREE_DATA_SIZE 2
 
-struct List {
+struct ListNode {
 
     int curr_element;
+    int phys_index;
     int next_index;
     int prev_index;
 
 };
 
-struct ListParametrs {
+struct List {
 
-    struct List* list;
-    size_t len_list;
-    int free_data[FREE_DATA_SIZE];
+    struct ListNode* list_node;
+    size_t capacity;
+    int free_data;
 
 };
 
-typedef struct ListParametrs ListParametrs;
+typedef struct List List;
 
 #endif

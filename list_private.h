@@ -6,11 +6,13 @@
 #include "struct_list.h"
 
 
-typedef struct ListParametrs ListParametrs;
+typedef struct List List;
 
-ErrorType ListInit(ListParametrs* list_par, const int size_list);
-void ListDestroy(ListParametrs* list_par, ErrorType* error);
-ErrorType ListVerify(ListParametrs* list_par);
-void DumpList(ListParametrs* list_par, const char* file, const int line);
+ErrorType ListInit(List* list, const int size_list);
+void ListDestroy(List* list, ErrorType* error);
+ErrorType ListVerify(List* list);
+void DumpList(List* list, const char* file, const int line);
+enum ProgramReturn ReallocList(struct List* list);
+ErrorType InitReallocatedList(List* list);
 
 #endif

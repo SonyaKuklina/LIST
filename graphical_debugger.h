@@ -5,9 +5,12 @@
 #include "add_func.h"
 #include "list_private.h"
 
-void GraphDump(ListParametrs* list_par, const char* file, const int line);
-bool CreateGraphPng(char* file_name_dot, char* png_file);
-void CreateAndOpenHtmlFile(char* png_file, ListParametrs* list_par,
+#define SIZE_NAME_PNG 100
+
+void GraphicalDumpList(List* list, const char* file, const int line);
+void CreateDotFile(List* list);
+bool CreateNamePng(char* file_name_dot, char* png_file);
+void CreateAndOpenHtmlFile(char* png_file, List* list,
                            const char* file, const int line);
 
 #endif

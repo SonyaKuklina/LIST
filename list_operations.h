@@ -4,8 +4,9 @@
 #include "struct_list.h"
 #include "add_func.h"
 
-int InsertToList(int element, int pos, struct ListParametrs* list_par, ErrorType* error);
-void DeleteFromList(int pos, struct ListParametrs* list_par, ErrorType* error);
+enum ProgramReturn InsertAfter(int element, int pos, struct List* list);
+enum ProgramReturn InsertBefore(int element, int pos, struct List* list);
+enum ProgramReturn Delete(int pos, struct List* list);
 
 
 #endif
